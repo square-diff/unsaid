@@ -1,0 +1,40 @@
+{
+  "name": "unsaid",
+  "version": "1.0.0",
+  "description": "See what a file says that you didn't mean to share, then remove it. Runs entirely in your browser.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "assets": "node scripts/assets.ts",
+    "dev": "npm run assets && vite",
+    "build": "npm run assets && vite build",
+    "preview": "vite preview",
+    "test": "node --test 'test/*.test.ts'",
+    "test:e2e": "playwright test",
+    "check": "svelte-check --fail-on-warnings && npm test"
+  },
+  "dependencies": {
+    "@fontsource-variable/martian-mono": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "pdfjs-dist": "^6.5.438",
+    "svelte": "^5.63.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/node": "^26.6.12",
+    "svelte-check": "^4.8.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "bin": {
+    "unsaid": "bin/unsaid.ts"
+  }
+}

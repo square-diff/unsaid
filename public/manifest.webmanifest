@@ -1,0 +1,1 @@
+{ "name": "Unsaid", "short_name": "Unsaid", "start_url": "./", "display": "standalone", "background_color": "#e4e8ec", "theme_color": "#e4e8ec", "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
